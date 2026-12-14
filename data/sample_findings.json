@@ -1,0 +1,7 @@
+[
+ {"id": "SEC-1001", "title": "Over-permissive IAM role", "owner": "team-payments", "manager": "mgr-payments", "due": "2026-11-20", "status": "open"},
+ {"id": "SEC-1002", "title": "Public storage bucket", "owner": "team-data", "manager": "mgr-data", "due": "2026-11-28", "status": "open", "extension_until": "2026-12-20"},
+ {"id": "SEC-1003", "title": "Unrotated access key", "owner": "team-ci", "manager": "mgr-ci", "due": "2026-11-25", "status": "fixed"},
+ {"id": "SEC-1004", "title": "Missing MFA on admin role", "owner": "team-platform", "manager": "mgr-platform", "due": "2026-12-30", "status": "open"},
+ {"id": "SEC-1005", "title": "Shared admin account in use", "owner": "team-search", "manager": "mgr-search", "due": "2026-11-01", "status": "open"}
+]
